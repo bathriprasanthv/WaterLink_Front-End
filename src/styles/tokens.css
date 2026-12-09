@@ -1,0 +1,70 @@
+:root {
+  /* Deep Ocean Navy — Primary */
+  --color-navy-50: 240 245 250;
+  --color-navy-100: 221 232 244;
+  --color-navy-200: 185 208 232;
+  --color-navy-300: 134 173 214;
+  --color-navy-400: 79 131 189;
+  --color-navy-500: 45 96 158;
+  --color-navy-600: 29 73 128;
+  --color-navy-700: 20 56 102;
+  --color-navy-800: 15 44 82;
+  --color-navy-900: 10 37 64;
+  --color-navy-950: 6 22 41;
+
+  /* Aqua / Teal — Accent */
+  --color-aqua-50: 237 253 252;
+  --color-aqua-100: 208 248 245;
+  --color-aqua-200: 165 240 235;
+  --color-aqua-300: 103 226 219;
+  --color-aqua-400: 42 200 194;
+  --color-aqua-500: 14 165 164;
+  --color-aqua-600: 11 132 135;
+  --color-aqua-700: 13 105 109;
+  --color-aqua-800: 16 84 89;
+  --color-aqua-900: 18 69 74;
+
+  /* Warm Amber — Strictly for Sponsored labels & warnings */
+  --color-amber-50: 255 251 235;
+  --color-amber-100: 254 243 199;
+  --color-amber-200: 253 230 138;
+  --color-amber-500: 245 158 11;
+  --color-amber-600: 217 119 6;
+  --color-amber-700: 180 83 9;
+
+  /* Soft off-white surfaces */
+  --color-surface: 246 249 252;
+  --color-surface-card: 255 255 255;
+  --color-surface-muted: 238 244 249;
+  --color-border: 217 227 237;
+
+  /* Ink / Typography */
+  --color-ink: 10 37 64;
+  --color-ink-secondary: 58 80 104;
+  --color-ink-muted: 100 120 142;
+
+  /* Radii & Motion */
+  --radius-card: 12px;
+  --radius-panel: 20px;
+  --transition-fast: 150ms;
+  --transition-normal: 200ms;
+  --transition-smooth: 250ms;
+}
+
+.dark {
+  --color-surface: 7 18 32;
+  --color-surface-card: 12 28 48;
+  --color-surface-muted: 18 39 66;
+  --color-border: 30 56 88;
+
+  --color-ink: 240 246 252;
+  --color-ink-secondary: 182 201 222;
+  --color-ink-muted: 130 155 182;
+
+  --color-navy-50: 14 33 56;
+  --color-navy-100: 20 46 77;
+  --color-aqua-50: 11 46 50;
+  --color-aqua-100: 14 62 66;
+  --color-amber-50: 55 37 10;
+  --color-amber-100: 78 52 14;
+}
